@@ -1,8 +1,11 @@
+from escape_puzzle import EscapePuzzle
+
+
 class LogicPuzzle(EscapePuzzle):
     def __init__(self):
         super().__init__("Logic Console", 15)
 
-    def display_puzzle():
+    def display_puzzle(self):
         print("===== LOGIC CONSOLE =====")
         print()
         print("A security code is multiplied by 3,")

@@ -1,4 +1,3 @@
-import abc
 from abc import ABC, abstractmethod
 
 class EscapePuzzle(ABC):
@@ -22,7 +21,7 @@ class EscapePuzzle(ABC):
         return self.__attempts >= 3 and not self.get_status()
 
     @abstractmethod
-    def display_puzzle():
+    def display_puzzle(self):
         pass
 
     @abstractmethod
